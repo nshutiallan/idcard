@@ -1,0 +1,14 @@
+{
+  "name": "Student ID Capture",
+  "short_name": "ID Capture",
+  "start_url": "./new.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0f172a",
+  "theme_color": "#2563eb",
+  "icons": [
+    { "src": "rica.jpg", "sizes": "192x192", "type": "image/jpeg", "purpose": "any" },
+    { "src": "rica.jpg", "sizes": "512x512", "type": "image/jpeg", "purpose": "any" }
+  ]
+}
+
